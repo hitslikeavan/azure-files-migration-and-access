@@ -1,0 +1,6 @@
+Case,DNS,Port445,Ticket,ShareWrite,FolderWrite
+Guest network,Pass,Fail,Unknown,Unknown,Unknown
+New sign-in,Pass,Pass,Fail,Unknown,Unknown
+Read-only group,Pass,Pass,Pass,Fail,Unknown
+Child folder,Pass,Pass,Pass,Pass,Fail
+Retest,Pass,Pass,Pass,Pass,Pass

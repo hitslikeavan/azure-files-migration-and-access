@@ -1,0 +1,27 @@
+[
+  {
+    "Scenario": "Guest network",
+    "Finding": "SMB transport",
+    "Status": "Blocked"
+  },
+  {
+    "Scenario": "New sign-in",
+    "Finding": "Kerberos ticket",
+    "Status": "Blocked"
+  },
+  {
+    "Scenario": "Read-only group",
+    "Finding": "Share role",
+    "Status": "Blocked"
+  },
+  {
+    "Scenario": "Child folder",
+    "Finding": "Folder ACL",
+    "Status": "Blocked"
+  },
+  {
+    "Scenario": "Retest",
+    "Finding": "All checks",
+    "Status": "Passed"
+  }
+]
